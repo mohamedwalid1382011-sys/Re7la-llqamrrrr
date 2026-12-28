@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>رحلة للقمر</title>
+<meta name="claude:search" content="صفحة رومانسية بالعربي بعنوان رحلة للقمر. بعد كلمة السر، الضغط على الكواكب بالترتيب يظهر رسائل حب حتى الوصول للقمر.">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;800&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;color-scheme:dark;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html{background:#17102f}
+body{font-family:Cairo,system-ui,sans-serif;color:#fff;text-align:center;min-height:100vh;
+background:radial-gradient(#ffffff55 1px,transparent 1.5px) 0 0/44px 44px,linear-gradient(#17102f,#2a1650) 0 0/100% 100%}
+h1{padding:28px 12px 6px;font-size:30px}
+p{padding:0 16px;font-size:15px}
+#gate form{display:flex;gap:8px;justify-content:center;margin-top:14px;padding:0 16px}
+input,#go{font:inherit;border-radius:12px;padding:8px 14px}
+input{width:150px;background:#0d0920;color:#fff;border:2px solid #4a6fd0;text-align:center}
+#go{background:#ffd76a;color:#2a1650;border:0;font-weight:800}
+#err{color:#ff9bb0;min-height:2em;margin-top:8px}
+[hidden]{display:none!important}
+#sky{max-width:380px;margin:20px auto 0;padding-bottom:140px}
+.row{height:86px;display:flex;padding:0 40px;direction:ltr}
+.row:nth-child(odd){justify-content:flex-end}
+.p{width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;background:var(--c);position:relative;opacity:.3;box-shadow:inset -10px -8px 14px #0007;transition:opacity .4s,box-shadow .4s}
+.p.on{opacity:1;box-shadow:inset -10px -8px 14px #0007,0 0 22px 5px #ffd76a77}
+.p.next{opacity:.65;animation:pulse 1.3s infinite alternate}
+.ring::after{content:"";position:absolute;left:-12px;right:-12px;top:17px;height:12px;border:3px solid #e8cf8a;border-radius:50%;transform:rotate(-18deg)}
+@keyframes pulse{to{transform:scale(1.15)}}
+#msg{position:fixed;left:14px;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));max-width:420px;margin:auto;padding:14px;border:1px solid #ffd76a88;border-radius:16px;background:#1d1340ee;font-size:16px}
+#end{margin:10px auto;width:240px}
+@media(prefers-reduced-motion:reduce){.p.next{animation:none}}
+
+html,body{background-color:#0b0720}
+body{background:radial-gradient(circle at 80% 8%,#6a3fb055,transparent 45%),radial-gradient(circle at 10% 70%,#c0418a33,transparent 45%),#0b0720;background-attachment:fixed}
+h1{font-size:36px;text-shadow:0 0 22px #ffd76aaa}
+.star{position:fixed;width:3px;height:3px;border-radius:50%;background:#fff;animation:tw 2s infinite alternate;pointer-events:none}
+@keyframes tw{to{opacity:.1}}
+#gate{margin:30px 18px;padding:24px 4px;border-radius:24px;background:#ffffff10;border:1px solid #ffffff25;backdrop-filter:blur(8px)}
+#go{background:linear-gradient(135deg,#ffe59a,#ff9ec4)}
+#bar{width:200px;height:8px;margin:14px auto;border-radius:9px;background:#ffffff1c;overflow:hidden}
+#bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#ff7eb3,#ffd76a);transition:width .6s}
+.row{position:relative;height:104px;align-items:center}
+.row::after{content:attr(data-n);position:absolute;top:82px;font-size:12px;opacity:.7;width:80px}
+.row:nth-child(odd)::after{right:23px}.row:nth-child(even)::after{left:23px}
+.p{width:56px;height:56px;z-index:1}
+.p.ring::after{top:22px}
+#msg{background:#1d1340d9;backdrop-filter:blur(10px);box-shadow:0 8px 30px #ff7eb340;z-index:5}
+#msg.pop{animation:pop .5s}
+@keyframes pop{from{transform:translateY(20px);opacity:0}}
+.heart{position:fixed;bottom:80px;pointer-events:none;z-index:6;animation:up 2.4s ease-out forwards}
+@keyframes up{to{transform:translateY(-75vh) rotate(25deg);opacity:0}}
+#end{width:290px;filter:drop-shadow(0 0 22px #ffd76a88)}
+
+h1{font-size:44px}
+p{font-size:21px}
+#gate form{flex-direction:column;align-items:center;gap:14px}
+input,#go{width:min(280px,100%);font-size:24px;padding:12px}
+#sky{max-width:520px;padding-bottom:200px}
+.row{height:140px;padding:0 36px}
+.p{width:92px;height:92px;flex:none}
+.p.ring::after{top:36px;left:-18px;right:-18px;height:20px;border-width:4px}
+.row::after{top:119px;font-size:16px;width:92px}
+.row:nth-child(odd)::after{right:36px}.row:nth-child(even)::after{left:36px}
+#msg{font-size:22px;padding:20px;max-width:500px}
+#bar{width:80%;max-width:360px;height:12px}
+#end{width:min(380px,95%)}
+</style>
+</head>
+<body>
+<noscript><p>افتحي الملف ده في متصفح Chrome أو Safari عشان يشتغل.</p></noscript>
+<h1>رحلة للقمر 🌙</h1>
+<section id="gate">
+<p>اكتبي الباسورد</p>
+<form id="f"><input id="pw" type="password" inputmode="numeric" autocomplete="off" aria-label="الباسورد"><button id="go">ابدأ الرحلة</button></form>
+<p id="err" role="alert"></p>
+</section>
+<main id="trip" hidden>
+<p>دوسي على الكواكب بالترتيب لحد القمر</p>
+<div id="sky"></div>
+<div id="msg" aria-live="polite">ابدأي من أول كوكب ✨</div>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const planets=[
+["عطارد","#b9b6b0","من يوم ما عرفتك وأيامي بقى ليها طعم."],
+["الزهرة","#e8b95c","أي مشوار وإنتي معايا بيبقى أحلى."],
+["الأرض","radial-gradient(circle at 35% 35%,#5fbf6a 0 22%,#2f7fe0 24%)","وجودك بيدفي أبرد يوم عندي."],
+["المريخ","#c4452f","ضحكتك هي الشمس بتاعتي."],
+["المشتري","repeating-linear-gradient(#e7c29a 0 7px,#a96f4d 7px 12px)","معاكي بحس بالأمان والراحة."],
+["زحل","#e2c275","أصغر تفاصيلك غالية عليا أوي."],
+["أورانوس","#7fe0dc","لو لفيت الكون كله هختارك إنتي."],
+["نبتون","#3b5fd9","نفسي نكمل الرحلة دي سوا."],
+["بلوتو","#d8d2c4","فاضل خطوة واحدة على القمر..."]];
+let n=0;
+planets.forEach(([name,color,text],i)=>{
+const row=document.createElement("div");row.className="row";
+const b=document.createElement("button");
+b.className="p"+(i==0?" next":"")+(i==5?" ring":"");
+b.style.setProperty("--c",color);b.setAttribute("aria-label",name);
+b.onclick=()=>{
+if(i>n)return;
+$("msg").textContent=text;
+if(i<n)return;
+b.className=b.className.replace(" next","")+" on";n++;
+const next=document.querySelectorAll(".p")[n];
+if(next){next.classList.add("next");next.scrollIntoView({behavior:"smooth",block:"center"})}
+else setTimeout(finish,1800);
+};
+row.appendChild(b);$("sky").appendChild(row);
+});
+function finish(){
+$("sky").insertAdjacentHTML("beforeend",`<svg id="end" viewBox="0 0 240 200" role="img" aria-label="اتنين قاعدين على القمر">
+<path d="M45 40C10 120 90 210 210 150C130 165 70 120 75 35Z" fill="#ffd76a"/>
+<rect x="95" y="100" width="36" height="48" rx="16" fill="#5b7cf0"/><rect x="133" y="108" width="34" height="42" rx="15" fill="#f0639a"/>
+<circle cx="115" cy="86" r="20" fill="#f1bd93"/><circle cx="148" cy="96" r="18" fill="#f1bd93"/>
+<path d="M94 86q0-27 23-22q20 3 19 22q-18-14-42 0M129 104q-2-30 24-26q20 5 14 36q-4-28-38-10" fill="#4a2b25"/>
+<path d="M106 90q4-4 8 0m7 0q4-4 8 0m12 10q3-3 7 0m6 0q3-3 7 0" fill="none" stroke="#3a211c" stroke-width="2"/>
+<text x="132" y="50" font-size="30" text-anchor="middle">❤️</text></svg>`);
+$("msg").textContent="وصلتي للقمر… بس قمري أنا إنتي 🤍";
+$("end").scrollIntoView({behavior:"smooth",block:"center"});
+}
+
+for(let i=0;i<45;i++){const d=document.createElement("i");d.className="star";d.style.cssText=`top:${Math.random()*100}%;left:${Math.random()*100}%;animation-delay:${Math.random()*2}s`;document.body.appendChild(d)}
+$("sky").insertAdjacentHTML("beforebegin",'<div id="bar"><i></i></div>');
+document.querySelectorAll(".row").forEach((r,i)=>r.dataset.n=planets[i][0]);
+function hearts(k){for(let i=0;i<k;i++){const h=document.createElement("span");h.className="heart";h.textContent=["💖","✨","🤍"][i%3];h.style.left=Math.random()*90+"%";h.style.animationDelay=Math.random()*.6+"s";document.body.appendChild(h);setTimeout(()=>h.remove(),3200)}}
+$("sky").addEventListener("click",e=>{if(!e.target.matches(".p.on"))return;$("bar").firstChild.style.width=n/planets.length*100+"%";const m=$("msg");m.classList.remove("pop");void m.offsetWidth;m.classList.add("pop");hearts(n==planets.length?30:4)});
+$("f").onsubmit=e=>{
+e.preventDefault();
+const v=$("pw").value.trim().replace(/[٠-٩]/g,d=>"٠١٢٣٤٥٦٧٨٩".indexOf(d));
+if(v==="1922011"){$("gate").hidden=true;$("trip").hidden=false}
+else $("err").textContent="الباسورد غلط، جربي تاني";
+};
+</script>
+</body>
+</html>
